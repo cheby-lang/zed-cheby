@@ -11,7 +11,7 @@ repository = "https://github.com/cheby-lang/zed-cheby"
 # repository and checks out `rev`, so `rev` must be a committed SHA. Switch to
 # the GitHub URL before publishing.
 repository = "https://github.com/cheby-lang/tree-sitter-cheby"
-rev = "9112e30fae82061c202b06b96089801394788ff5"
+rev = "87b53b70c9c897dc533b14379ef4a8e0e57600d8"
 
 [language_servers.cheby]
 name = "Cheby"
