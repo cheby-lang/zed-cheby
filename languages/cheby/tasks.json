@@ -1,0 +1,38 @@
+[
+  {
+    "label": "cheby test $ZED_CUSTOM_test",
+    "command": "cheby",
+    "args": [
+      "test",
+      "$ZED_CUSTOM_test"
+    ],
+    "cwd": "$ZED_DIRNAME",
+    "tags": [
+      "cheby-test"
+    ]
+  },
+  {
+    "label": "cheby test",
+    "command": "cheby",
+    "args": [
+      "test"
+    ],
+    "cwd": "$ZED_DIRNAME"
+  },
+  {
+    "label": "cheby run",
+    "command": "cheby",
+    "args": [
+      "run"
+    ],
+    "cwd": "$ZED_DIRNAME"
+  },
+  {
+    "label": "cheby check",
+    "command": "cheby",
+    "args": [
+      "check"
+    ],
+    "cwd": "$ZED_DIRNAME"
+  }
+]
