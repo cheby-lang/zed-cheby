@@ -1,6 +1,6 @@
 # zed-cheby
 
-Cheby support for [Zed](https://zed.dev): syntax highlighting, the outline, brackets and indentation from the [tree-sitter-cheby](https://github.com/cheby-lang/tree-sitter-cheby) grammar, and the Cheby language server, `cheby lsp`.
+Cheby support for [Zed](https://zed.dev): syntax highlighting, also of the examples in doc comments, the outline, brackets and indentation from the [tree-sitter-cheby](https://github.com/cheby-lang/tree-sitter-cheby) grammar, and the Cheby language server, `cheby lsp`.
 
 The extension is not in Zed's extension registry yet. Install it as a dev extension, as below.
 
