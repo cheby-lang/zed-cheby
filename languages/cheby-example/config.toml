@@ -1,0 +1,9 @@
+# The examples of Cheby doc comments, which languages/cheby/injections.scm
+# parses with the same grammar. It has no injections of its own, so the
+# layers stop here. Hidden from the language picker, and no file is one.
+name = "Cheby Example"
+grammar = "cheby"
+path_suffixes = []
+hidden = true
+line_comments = ["// "]
+tab_size = 2
